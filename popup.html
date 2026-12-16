@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Pixel Peek</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Pixel Peek</h1>
+    <p class="sub">Hover over a color, click, it's copied.</p>
+  </header>
+
+  <button id="pick" class="primary">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+      <path fill="currentColor" d="M20.7 5.6 18.4 3.3a1 1 0 0 0-1.4 0l-3.1 3.1-1.4-1.4-1.4 1.4 1.4 1.4-8.6 8.6V20h3.6l8.6-8.6 1.4 1.4 1.4-1.4-1.4-1.4 3.1-3.1a1 1 0 0 0 0-1.3ZM6.8 18H6v-.8l8.2-8.2.8.8L6.8 18Z"/>
+    </svg>
+    Pick a color
+  </button>
+  <p class="kbd">Shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd></p>
+  <p id="error" class="error" hidden></p>
+
+  <section>
+    <label class="row">
+      <span>Copy format</span>
+      <select id="format">
+        <option value="hex">HEX (#1A2B3C)</option>
+        <option value="rgb">RGB (rgb(26, 43, 60))</option>
+        <option value="hsl">HSL (hsl(210, 40%, 17%))</option>
+      </select>
+    </label>
+  </section>
+
+  <section>
+    <div class="row">
+      <span>Recent colors</span>
+      <button id="clear" class="link">Clear</button>
+    </div>
+    <div id="history" class="history"></div>
+    <p id="empty" class="empty">No colors picked yet.</p>
+  </section>
+
+  <details class="help">
+    <summary>Tips</summary>
+    <ul>
+      <li><b>Click</b>: copy and close</li>
+      <li><b>Shift + click</b>: copy and keep picking</li>
+      <li><b>F</b>: switch between HEX / RGB / HSL</li>
+      <li><b>Arrow keys</b>: move 1 pixel, <b>Enter</b>: copy</li>
+      <li><b>Esc</b> or right-click: exit</li>
+    </ul>
+  </details>
+
+  <div id="toast" class="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Pixel Peek – Hover Color Picker",
+  "short_name": "Pixel Peek",
+  "version": "1.0.0",
+  "description": "Hover over any color on a page, see its HEX, RGB or HSL code and copy it with one click.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Pixel Peek",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "start-picker": {
+      "suggested_key": { "default": "Alt+Shift+C" },
+      "description": "Start the color picker"
+    }
+  }
+}
