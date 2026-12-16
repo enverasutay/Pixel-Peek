@@ -31,7 +31,7 @@ Pixel Peek reads the actual pixel on screen, so it works on images, gradients an
 _(Link coming soon.)_
 
 ### Manually (developer mode)
-1. [Download this repository as a ZIP](https://github.com/Akkbas/Pixel-Peek/archive/refs/heads/main.zip) and extract it.
+1. [Download this repository as a ZIP](https://github.com/enverasutay/Pixel-Peek/archive/refs/heads/main.zip) and extract it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the extracted folder.
