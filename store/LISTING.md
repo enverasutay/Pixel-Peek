@@ -55,7 +55,7 @@ Show the color code of the pixel under the mouse cursor and copy it to the clipb
 **Data usage:** Leave every data type unchecked (nothing is collected). Tick the three certification checkboxes at the bottom.
 
 **Privacy policy URL:**
-`https://github.com/Akkbas/pixel-peek/blob/main/PRIVACY.md`
+`https://github.com/Akkbas/Pixel-Peek/blob/main/PRIVACY.md`
 
 ---
 
